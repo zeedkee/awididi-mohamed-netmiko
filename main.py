@@ -1,9 +1,11 @@
+from netmiko import ConnectHandler
+
 def acces_netmiko():
  cisco = {
-  "device_type":"cisco 8000v"
-  "host": "sandbox-iosxe-latest-1.cisco.com"
-  "username" : "admin"
-  "password" : "C1sco12345"
+  "device_type":"cisco 8000v",
+  "host": "sandbox-iosxe-latest-1.cisco.com",
+  "username" : "admin",
+  "password" : "C1sco12345",
   "port" : "22"
 }
 
@@ -12,7 +14,7 @@ print(net_connect.send_command("show clock"))
 
 interfaces=net_connect.send_command("show interfaces")
 
-open with ("interfaces.txt","w") as f:
+with open("interfaces.txt","w") as f:
  f.write(interfaces)
 
 net_connect.disconnect()
