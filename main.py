@@ -9,7 +9,7 @@ def acces_netmiko():
   "port" : "22"
 }
 
-net_connect = Connect_Handler(**cisco)
+net_connect = ConnectHandler(**cisco)
 print(net_connect.send_command("show clock"))
 
 interfaces=net_connect.send_command("show interfaces")
