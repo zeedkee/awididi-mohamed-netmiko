@@ -17,5 +17,10 @@ open with ("interfaces.txt","w") as f:
 
 net_connect.disconnect()
 
+def dire_salut():
+    print("Salut, Git!")
+
+dire_salut()
+
 print("Hello,Git!")
 
